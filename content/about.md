@@ -26,5 +26,5 @@ My work spans model training, post-training, evaluation, agent design, and produ
 
 - **Email**: beibeiwang045@gmail.com
 - **GitHub**: [bei-bei-wang](https://github.com/bei-bei-wang)
-- **LinkedIn**: [baybeibei](https://www.linkedin.com/in/baybeibei)
+- **LinkedIn**: [baybei](https://www.linkedin.com/in/baybei)
 - **Location**: San Francisco Bay Area

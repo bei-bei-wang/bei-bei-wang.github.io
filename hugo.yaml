@@ -39,7 +39,7 @@ params:
     - name: github
       url: https://github.com/bei-bei-wang
     - name: linkedin
-      url: https://www.linkedin.com/in/baybeibei
+      url: https://www.linkedin.com/in/baybei
     - name: email
       url: mailto:beibeiwang045@gmail.com
     - name: rss
