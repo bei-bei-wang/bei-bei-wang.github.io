@@ -1,0 +1,61 @@
+baseURL: https://bei-bei-wang.github.io/
+title: Bei-Bei Wang
+theme: PaperMod
+locale: en-us
+enableRobotsTXT: true
+pagination:
+  pagerSize: 8
+
+taxonomies:
+  tag: tags
+
+outputs:
+  home: [HTML, RSS, JSON]   # JSON is the search index
+
+markup:
+  highlight:
+    noClasses: false
+
+params:
+  env: production
+  author: Bei-Bei Wang
+  description: Notes on agentic RL, LLM post-training and coding agents.
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowPostNavLinks: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  TocOpen: false
+  ShowRssButtonInSectionTermList: true
+
+  # Site visit counts. Put the GoatCounter site code here to switch it on.
+  goatcounter: ""
+
+  homeInfoParams:
+    Title: "👋 Hi, I'm Bei-Bei"
+    Content: I'm a researcher and engineer working on LLM agents. I write here about agentic RL, post-training, and what makes coding agents work.
+
+  socialIcons:
+    - name: github
+      url: https://github.com/bei-bei-wang
+    - name: linkedin
+      url: https://www.linkedin.com/in/sylviabeibei
+    - name: email
+      url: mailto:beibeiwang045@gmail.com
+    - name: rss
+      url: index.xml
+
+  assets:
+    favicon: /favicon.svg
+    favicon16x16: /favicon.svg
+    favicon32x32: /favicon.svg
+    apple_touch_icon: /favicon.svg
+    safari_pinned_tab: /favicon.svg
+
+menus:
+  main:
+    - { name: Archive, pageRef: /archives, weight: 10 }
+    - { name: Tags, pageRef: /tags, weight: 20 }
+    - { name: Search, pageRef: /search, weight: 30 }
+    - { name: Book, url: "https://bei-bei-wang.github.io/CodingAgents/", weight: 40 }
+    - { name: About, pageRef: /about, weight: 50 }
